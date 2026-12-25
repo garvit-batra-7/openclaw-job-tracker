@@ -1,0 +1,13 @@
+# Your own settings and data. Never commit these.
+config.json
+.env
+data/
+logs/
+*.xlsx
+
+# Made by the tools
+*.log
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]

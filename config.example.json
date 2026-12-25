@@ -1,0 +1,66 @@
+{
+  "model": "qwen3.5:4b",
+  "jooble_days": 7,
+  "board_max_age_days": 60,
+  "max_ai_checks_per_candidate": 60,
+  "min_rule_score_for_ai": 45,
+  "best_match_score": 70,
+  "country_code": "IN",
+  "jooble_site": "in.jooble.org",
+  "jooble_location": "India",
+  "places": "india|bengaluru|bangalore|hyderabad|secunderabad|pune|gurgaon|gurugram|mumbai|noida|delhi|chennai|kolkata|ahmedabad|kochi|jaipur|indore|coimbatore",
+  "boards": {
+    "greenhouse": ["databricks", "groww", "rubrik", "stripe", "airbnb", "coinbase", "mongodb", "elastic", "gitlab", "twilio", "okta", "figma", "druva", "razorpaysoftwareprivatelimited", "glance", "inmobi", "observeai", "sumologic", "mixpanel", "truecaller", "samsara", "hackerrank", "newrelic", "fivetran"],
+    "lever": ["cred", "meesho", "paytm", "zeta", "fampay", "mindtickle", "hevodata", "coupa"],
+    "ashby": ["sarvam", "atlan", "smallest", "elevenlabs", "notion", "openai", "harvey"]
+  },
+  "candidates": {
+    "asha": {
+      "workbook": "Asha_Jobs.xlsx",
+      "experience_from": "2021-02-01",
+      "experience_to": null,
+      "summary": "EXAMPLE, replace with your own. Web developer, full-time since February 2021. Builds web pages in JavaScript, TypeScript and React, with tests and accessible design. Some GraphQL. Targets: front-end, web or UI engineer. Not shown: Angular, Docker, mobile apps, server administration.",
+      "queries": ["Frontend Developer", "React Developer", "Web Developer", "UI Engineer"],
+      "roles": [
+        ["front[- ]?end|\\breact(\\.?js)?\\b", 35, "Front-end"],
+        ["\\bui\\b.*(engineer|developer)|\\bweb\\b.*(engineer|developer)", 32, "Web"],
+        ["javascript|typescript", 28, "JavaScript"],
+        ["software (development )?engineer|software developer", 20, "Software engineer"]
+      ],
+      "exclude_title": "\\bintern(ship)?\\b|trainee|\\bqa\\b|test(ing)? (automation )?engineer|designer|sales\\b|marketing|recruit|data (engineer|scientist|analyst)|devops|\\bios\\b|android|wordpress|part[- ]time|freelance",
+      "skills": {
+        "javascript": ["javascript"],
+        "typescript": ["typescript"],
+        "react": ["react(\\.?js)?"],
+        "graphql": ["graphql"],
+        "html": ["html5?"],
+        "css": ["css3?"],
+        "accessibility": ["accessibility", "wcag"],
+        "git": ["git"]
+      }
+    },
+    "ben": {
+      "workbook": "Ben_Jobs.xlsx",
+      "experience_from": "2019-09-01",
+      "experience_to": "2025-03-31",
+      "summary": "EXAMPLE, replace with your own or delete this person. Accountant with full-time experience from September 2019 to March 2025. Month-end closing, bank reconciliation, GST returns and vendor payments in Tally and Excel. Targets: accountant or accounts payable roles. Not shown: SAP, audit, team management.",
+      "queries": ["Accountant", "Accounts Payable", "GST Accountant"],
+      "roles": [
+        ["accountant", 35, "Accountant"],
+        ["accounts? (payable|receivable)", 32, "Accounts payable"],
+        ["\\bgst\\b|\\btax\\b", 26, "Tax"],
+        ["accounts (executive|officer)", 24, "Accounts"]
+      ],
+      "exclude_title": "\\bintern(ship)?\\b|trainee|chartered|audit|sales\\b|marketing|recruit|engineer|developer|part[- ]time|freelance",
+      "skills": {
+        "tally": ["tally( ?prime)?"],
+        "excel": ["excel"],
+        "gst": ["gst"],
+        "bank reconciliation": ["(bank )?reconciliations?"],
+        "month-end closing": ["month[- ]end"],
+        "accounts payable": ["accounts payable"]
+      }
+    }
+  },
+  "other_skills": ["swift", "java", "python", "kotlin", "jetpack compose", "react native", "flutter", "react(\\.?js)?", "angular", "vue", "node(\\.?js)?", "typescript", "javascript", "spring( ?boot)?", "\\.net", "c#", "c\\+\\+", "php", "ruby", "rust", "scala", "aws", "azure", "gcp", "kubernetes", "docker", "terraform", "kafka", "mongodb", "dynamodb", "elasticsearch", "cassandra", "graphql", "grpc", "microservices", "django", "fastapi", "pytorch", "tensorflow", "langchain", "langgraph", "salesforce", "servicenow", "palantir", "snowflake", "bigquery", "redshift", "databricks", "spark", "airflow", "dbt", "looker", "qlik(view|sense)?", "alteryx", "sas", "machine learning", "statistics", "a/b test(ing)?", "google analytics", "jira", "sap", "unity", "dart"]
+}
